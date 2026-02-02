@@ -1,0 +1,31 @@
+target/
+out/
+bin/
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+.gradle/
+build/
+.mvn/
+
+*.log
+logs/
+*.tmp
+*.temp
+.cache/
+
+*.class
+*.jar
+*.war
+*.ear
+
+.DS_Store  # Mac系统文件
+Thumbs.db  # Windows系统文件
+.env       # 环境变量文件
+coverage/  # 测试覆盖率报告
